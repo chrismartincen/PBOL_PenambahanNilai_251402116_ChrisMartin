@@ -21,7 +21,6 @@ public class ParkirKampus {
     }
 
     public static void main(String[] args) {
-
         // untuk memanggil method
         int motor1 = hitungBiaya(1);
         int motor2 = hitungBiaya(4);
